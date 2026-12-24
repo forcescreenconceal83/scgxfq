@@ -1,0 +1,9 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+.env
+node_modules/
+temp/
+*.log
+
+cookies.txt
+*.pem
+*.key
